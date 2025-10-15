@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/vehicle-manager/static/css/main.0f85d530.css",
+    "main.js": "/vehicle-manager/static/js/main.032113e6.js",
+    "static/js/488.5b11acb6.chunk.js": "/vehicle-manager/static/js/488.5b11acb6.chunk.js",
+    "index.html": "/vehicle-manager/index.html",
+    "main.0f85d530.css.map": "/vehicle-manager/static/css/main.0f85d530.css.map",
+    "main.032113e6.js.map": "/vehicle-manager/static/js/main.032113e6.js.map",
+    "488.5b11acb6.chunk.js.map": "/vehicle-manager/static/js/488.5b11acb6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0f85d530.css",
+    "static/js/main.032113e6.js"
+  ]
+}
